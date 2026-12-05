@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9149,
       "digest": "sha256:4ba2c67edbc6bdf84a93ea4ee8b7c53677b5178e7f67180b2bf850cbbd9e0296",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-25T21:35:57Z",
       "updated_at": "2026-11-25T21:35:57Z",
       "browser_download_url": "https://github.com/tconbeer/harlequin/releases/download/v2.18.0/hsql-2.18.0-py3-none-any.whl"
