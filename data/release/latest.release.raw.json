@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 356776,
       "digest": "sha256:51c37d2d5e65bea21aa0468a222ac1c077f4225c1852b1cda029599f1818fb90",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-25T21:35:57Z",
       "updated_at": "2026-11-25T21:35:57Z",
       "browser_download_url": "https://github.com/tconbeer/harlequin/releases/download/v2.18.0/harlequin-2.18.0-py3-none-any.whl"
