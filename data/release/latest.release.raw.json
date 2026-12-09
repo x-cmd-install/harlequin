@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 328217,
       "digest": "sha256:8b2797c945dbd5d96279eb9ac5028464d4d0b870f5d7beea7309309ccee802fd",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-25T21:35:57Z",
       "updated_at": "2026-11-25T21:35:57Z",
       "browser_download_url": "https://github.com/tconbeer/harlequin/releases/download/v2.18.0/harlequin-2.18.0.tar.gz"
