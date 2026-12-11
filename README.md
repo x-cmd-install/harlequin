@@ -38,22 +38,22 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,564 · **Forks**: 195 · **Open issues**: 319 · **Contributors**: 31
+- **Stars**: 6,564 · **Forks**: 197 · **Open issues**: 319 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 595 · **Open PRs**: 30 · **Closed issues**: 297 · **Open issues**: 22 · **Commits**: 624
+- **Releases**: 109 · **Merged PRs**: 595 · **Open PRs**: 34 · **Closed issues**: 297 · **Open issues**: 22 · **Commits**: 624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 7 | 10 | 2 | 3 | 6 |
-| last60d | 2026-10-11 | 3 | 33 | 19 | 7 | 8 | 32 |
-| 90d | 2026-09-11 | 7 | 65 | 19 | 11 | 8 | 67 |
-| last180d | 2026-06-13 | 18 | 187 | 28 | 37 | 10 | 190 |
-| 360d | 2025-12-15 | 21 | 206 | 30 | 50 | 11 | 208 |
-| last720d | 2024-12-20 | 36 | 275 | 30 | 106 | 14 | 285 |
+| 30d | 2026-11-11 | 1 | 6 | 14 | 2 | 3 | 6 |
+| last60d | 2026-10-12 | 3 | 32 | 23 | 7 | 8 | 32 |
+| 90d | 2026-09-12 | 7 | 65 | 23 | 11 | 8 | 67 |
+| last180d | 2026-06-14 | 18 | 187 | 32 | 37 | 10 | 190 |
+| 360d | 2025-12-16 | 21 | 206 | 34 | 50 | 11 | 208 |
+| last720d | 2024-12-21 | 36 | 275 | 34 | 106 | 14 | 285 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for harlequin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:01:35Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:46:39Z._
