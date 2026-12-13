@@ -38,7 +38,7 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,564 · **Forks**: 197 · **Open issues**: 319 · **Contributors**: 31
+- **Stars**: 6,566 · **Forks**: 196 · **Open issues**: 319 · **Contributors**: 31
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 6 | 14 | 2 | 3 | 6 |
-| last60d | 2026-10-13 | 3 | 32 | 23 | 7 | 8 | 32 |
-| 90d | 2026-09-13 | 7 | 65 | 23 | 11 | 8 | 67 |
-| last180d | 2026-06-15 | 18 | 187 | 31 | 37 | 10 | 190 |
-| 360d | 2025-12-17 | 21 | 205 | 34 | 50 | 11 | 208 |
-| last720d | 2024-12-22 | 36 | 275 | 34 | 106 | 14 | 285 |
+| 30d | 2026-11-13 | 1 | 5 | 14 | 1 | 3 | 3 |
+| last60d | 2026-10-14 | 3 | 31 | 23 | 7 | 8 | 28 |
+| 90d | 2026-09-14 | 7 | 55 | 23 | 11 | 8 | 47 |
+| last180d | 2026-06-16 | 18 | 187 | 31 | 37 | 10 | 189 |
+| 360d | 2025-12-18 | 20 | 205 | 34 | 49 | 11 | 199 |
+| last720d | 2024-12-23 | 36 | 275 | 34 | 106 | 14 | 285 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for harlequin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:05:37Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:43:17Z._
