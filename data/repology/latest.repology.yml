@@ -208,3 +208,16 @@
     - daniel@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: harlequin
+  binname: harlequin
+  visiblename: harlequin
+  version: 2.18.0
+  origversion: 2.18.0-1
+  status: newest
+  summary: The SQL IDE for Your Terminal
+  maintainers:
+    - alphajack@aur
+    - dominiquini@aur
+  licenses:
+    - MIT
