@@ -33,27 +33,27 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.18.0` (2026-11-25)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-30
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 6,575 · **Forks**: 198 · **Open issues**: 320 · **Contributors**: 31
+- **Stars**: 6,576 · **Forks**: 199 · **Open issues**: 321 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 109 · **Merged PRs**: 596 · **Open PRs**: 31 · **Closed issues**: 297 · **Open issues**: 23 · **Commits**: 625
+- **Releases**: 109 · **Merged PRs**: 597 · **Open PRs**: 33 · **Closed issues**: 297 · **Open issues**: 24 · **Commits**: 626
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 9 | 0 | 3 | 1 |
-| last60d | 2026-10-30 | 1 | 21 | 15 | 2 | 4 | 21 |
-| 90d | 2026-09-30 | 5 | 43 | 20 | 10 | 9 | 35 |
-| last180d | 2026-07-02 | 18 | 187 | 27 | 35 | 11 | 190 |
-| 360d | 2026-01-03 | 19 | 196 | 31 | 49 | 11 | 200 |
-| last720d | 2025-01-08 | 36 | 270 | 31 | 105 | 15 | 278 |
+| 30d | 2026-11-30 | 0 | 1 | 10 | 0 | 4 | 2 |
+| last60d | 2026-10-31 | 1 | 22 | 17 | 2 | 5 | 22 |
+| 90d | 2026-10-01 | 5 | 39 | 22 | 7 | 10 | 36 |
+| last180d | 2026-07-03 | 18 | 188 | 29 | 35 | 12 | 191 |
+| 360d | 2026-01-04 | 19 | 197 | 33 | 49 | 12 | 201 |
+| last720d | 2025-01-09 | 36 | 271 | 33 | 104 | 16 | 279 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for harlequin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:15Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:42:18Z._
