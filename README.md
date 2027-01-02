@@ -38,7 +38,7 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,579 · **Forks**: 198 · **Open issues**: 321 · **Contributors**: 31
+- **Stars**: 6,581 · **Forks**: 198 · **Open issues**: 321 · **Contributors**: 31
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 9 | 0 | 4 | 2 |
-| last60d | 2026-11-02 | 1 | 20 | 16 | 2 | 5 | 22 |
-| 90d | 2026-10-03 | 3 | 36 | 22 | 7 | 10 | 36 |
-| last180d | 2026-07-05 | 18 | 188 | 29 | 35 | 12 | 191 |
-| 360d | 2026-01-06 | 19 | 197 | 33 | 49 | 12 | 201 |
-| last720d | 2025-01-11 | 36 | 271 | 33 | 104 | 16 | 279 |
+| 30d | 2026-12-03 | 0 | 1 | 7 | 0 | 2 | 2 |
+| last60d | 2026-11-03 | 1 | 20 | 16 | 2 | 5 | 22 |
+| 90d | 2026-10-04 | 3 | 36 | 22 | 7 | 10 | 36 |
+| last180d | 2026-07-06 | 18 | 188 | 29 | 35 | 12 | 191 |
+| 360d | 2026-01-07 | 19 | 197 | 33 | 49 | 12 | 201 |
+| last720d | 2025-01-12 | 36 | 271 | 33 | 104 | 16 | 279 |
 
 ## Release assets
 
@@ -65,17 +65,6 @@ Total: **83,451** lines of code across **364** files in the top 5 languages.
 | [hsql-2.18.0.tar.gz](https://github.com/tconbeer/harlequin/releases/download/v2.18.0/hsql-2.18.0.tar.gz) | 11.0 KiB | `native/unknown` |
 | [LICENSE](https://github.com/tconbeer/harlequin/releases/download/v2.18.0/LICENSE) | 1.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/harlequin). **7** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.18.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `2.5.1` | ⚠️ outdated |
-| Homebrew | `2.18.0` | ✅ latest |
-| Nix unstable | `2.18.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for harlequin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `harlequin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +74,4 @@ Install metadata for harlequin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:06:28Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:38:46Z._
